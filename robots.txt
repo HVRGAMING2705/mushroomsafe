@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mushroomsafe.vercel.app/sitemap.xml
